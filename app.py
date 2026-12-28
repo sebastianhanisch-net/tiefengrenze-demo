@@ -18,6 +18,7 @@ import modul_frisch
 
 modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
 
+import pandas  # noqa: F401  (vor Plotly laden: beim Kaltstart sah Plotly sonst ein halb geladenes pandas)
 import streamlit as st
 
 import tfg_constants as C
